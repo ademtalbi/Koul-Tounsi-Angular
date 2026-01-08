@@ -1,0 +1,19 @@
+#hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #4f46e5, #f97316);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#hero h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+#hero p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}

@@ -1,0 +1,27 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- Logo -->
+    <h1 class="logo">Koul Tounsi 🇹🇳</h1>
+
+    <!-- Mobile Button -->
+    <button class="menu-btn" (click)="toggle()">
+      ☰
+    </button>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" *ngIf="isOpen">
+    <a href="#hero" (click)="toggle()">Home</a>
+    <a href="#menu" (click)="toggle()">Menu</a>
+    <a href="#testimonials" (click)="toggle()">Reviews</a>
+    <a href="#contact" (click)="toggle()">Contact</a>
+  </div>
+</nav>

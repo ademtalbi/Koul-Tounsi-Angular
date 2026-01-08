@@ -1,0 +1,115 @@
+/* ===== Testimonials Section ===== */
+.testimonials {
+  background: linear-gradient(120deg, #fdfbfb, #ebedee);
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.testimonials-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #333;
+  position: relative;
+}
+
+.testimonials-title::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background: #ff6b6b;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* ===== Slider ===== */
+.testimonials-slider {
+  display: flex;
+  gap: 30px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ===== Cards ===== */
+.testimonial-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  min-width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s forwards;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* ===== Texts & Stars ===== */
+.testimonial-text {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.testimonial-stars {
+  color: #ffb400;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+}
+
+.star {
+  display: inline-block;
+  opacity: 0;
+  transform: scale(0);
+  animation: starPop 0.5s forwards;
+  animation-delay: calc(var(--i) * 0.1s);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes starPop {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .testimonials-title {
+    font-size: 2.2rem;
+  }
+
+  .testimonial-card {
+    min-width: 250px;
+    padding: 20px 15px;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,15 @@
+<section id="testimonials" class="testimonials">
+  <h2 class="testimonials-title">Customer Reviews</h2>
+
+  <div class="testimonials-slider" #slider>
+    <div *ngFor="let t of testimonials$ | async; let i = index; trackBy: trackByFn" class="testimonial-card">
+      <p class="testimonial-text">"{{ t.message }}"</p>
+      <p class="testimonial-name">– {{ t.name }}</p>
+      <div class="testimonial-stars">
+        <ng-container *ngFor="let star of [].constructor(t.rating); let j = index">
+          <span class="star" [style.--i]="j">{{ '★' }}</span>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+</section>

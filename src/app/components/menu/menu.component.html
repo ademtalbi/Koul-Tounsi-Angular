@@ -1,0 +1,19 @@
+<section id="menu" class="menu-section">
+  <h2 class="menu-title">Our Menu</h2>
+
+  <div class="menu-grid">
+    <div class="menu-card" *ngFor="let item of menu">
+      <div class="menu-image">
+        <img [src]="item.imageUrl" [alt]="item.name" />
+      </div>
+
+      <div class="menu-content">
+        <h3>{{ item.name }}</h3>
+        <p class="description">{{ item.description }}</p>
+        <span class="price">
+          {{ item.price | currency:'TND' }}
+        </span>
+      </div>
+    </div>
+  </div>
+</section>

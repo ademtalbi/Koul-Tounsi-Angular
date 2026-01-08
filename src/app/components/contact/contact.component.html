@@ -1,0 +1,69 @@
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <h2 class="contact-title">Contact Us</h2>
+    <p class="contact-subtitle">
+Vous avez une question ou souhaitez passer une commande ? Envoyez-nous un message 🍽️    </p>
+
+    <!-- 👇 FORM -->
+    <form class="contact-form" (ngSubmit)="submitForm()">
+
+      <!-- Name -->
+      <div class="form-group">
+        <input
+          type="text"
+          name="name"
+          placeholder="Votre nom"
+          [(ngModel)]="name"
+          required
+        />
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <input
+          type="email"
+          name="email"
+          placeholder="Numéro de table"
+          [(ngModel)]="email"
+          required
+        />
+      </div>
+
+      <!-- Message -->
+      <div class="form-group">
+        <textarea
+          name="message"
+          placeholder="Votre commande"
+          [(ngModel)]="message"
+          [maxlength]="maxMessageLength"
+          required>
+        </textarea>
+
+        <span class="char-count">
+          {{ message.length }} / {{ maxMessageLength }}
+        </span>
+      </div>
+
+      <!-- Button -->
+      <button
+        type="submit"
+        class="btn-submit"
+        [disabled]="!isFormValid || loading">
+
+        {{ loading ? 'Envoi...' : 'Envoyer la Commande' }}
+      </button>
+
+      <!-- Success -->
+      <p class="Envoi" *ngIf="submitted">
+        ✅ Commande envoyée avec succès !
+      </p>
+
+      <!-- Error -->
+      <p class="error" *ngIf="error">
+❌ Une erreur s'est produite. Veuillez réessayer.      </p>
+
+    </form>
+
+  </div>
+</section>

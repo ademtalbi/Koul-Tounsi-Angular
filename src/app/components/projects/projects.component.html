@@ -1,0 +1,11 @@
+<section id="projects" class="projects">
+  <h2 class="projects-title">Special Dishes</h2>
+
+  <div class="projects-grid">
+    <article class="project-card" *ngFor="let s of specials">
+      <div class="project-icon">🍽️</div>
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.desc }}</p>
+    </article>
+  </div>
+</section>
